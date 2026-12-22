@@ -26,3 +26,11 @@ The DM Optical team
 - Holiday hours: "Our office will be closed on [dates]. Online orders placed during the holidays will ship from [date]."
 - A line for Chinese-speaking partners: "圣诞快乐，新年快乐！感谢一路以来的支持与合作。"
 - Tag your key partners' LinkedIn pages in the second paragraph so they see the post.
+
+---
+
+## Alternative image: lenses as ornaments
+
+**Image:** `images/00_christmas_new_year_ornaments.png`
+
+**Alt text:** Four DM Optical machine vision lenses hanging like Christmas ornaments on red satin ribbons from a pine garland with warm fairy lights, red berries and baubles, above gift boxes. Text: "Merry Christmas & a Happy New Year. Thank you to our partners and customers for your trust in 2026. Wishing you a clear, sharp and joyful 2027."
