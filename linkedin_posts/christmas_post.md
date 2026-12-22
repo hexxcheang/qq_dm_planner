@@ -20,7 +20,7 @@ The DM Optical team
 
 ---
 
-**Alt text:** DM Optical industrial lenses surrounded by soft gold festive lights, with the text "Merry Christmas and a Happy New Year. To our partners and customers: thank you for your trust this year. Wishing you a clear, sharp 2027."
+**Alt text:** Festive cream card with red, green and gold Christmas ornaments. The centre ornament holds a photo of DM Optical machine vision lenses. Text: "Merry Christmas & a Happy New Year. To our partners and customers: thank you for your trust in 2026. Wishing you a clear, sharp and joyful 2027. From all of us at DM Optical."
 
 **Optional additions:**
 - Holiday hours: "Our office will be closed on [dates]. Online orders placed during the holidays will ship from [date]."
